@@ -1,86 +1,86 @@
 {
- "date": "2026-11-25",
- "tirages": 2000,
- "tirages_etoiles": 1060,
+ "date": "2026-11-28",
+ "tirages": 2002,
+ "tirages_etoiles": 1062,
  "simulations": 300,
  "seuil": 0.0038,
  "tests": [
   {
    "nom": "Certaines boules sortent trop ou pas assez",
    "sens": "Une boule plus lourde ou plus légère que les autres.",
-   "p": 0.183,
+   "p": 0.136,
    "verdict": "rien"
   },
   {
    "nom": "Idem sur les 200 derniers tirages",
    "sens": "Un défaut du jeu de boules utilisé en ce moment.",
-   "p": 0.156,
+   "p": 0.123,
    "verdict": "rien"
   },
   {
    "nom": "Certaines paires de boules sortent trop ensemble",
    "sens": "Des boules qui se suivent dans la machine.",
-   "p": 0.243,
+   "p": 0.203,
    "verdict": "rien"
   },
   {
    "nom": "La première boule sortie est souvent la même",
    "sens": "Un défaut au démarrage de la machine.",
-   "p": 0.618,
+   "p": 0.598,
    "verdict": "rien"
   },
   {
    "nom": "Les boules diffèrent entre mardi et vendredi",
    "sens": "Deux machines ou deux jeux de boules inégaux.",
-   "p": 0.897,
+   "p": 0.917,
    "verdict": "rien"
   },
   {
    "nom": "Trop de pairs ou d'impairs dans un tirage",
    "sens": "Un déséquilibre entre deux groupes de boules.",
-   "p": 0.276,
+   "p": 0.282,
    "verdict": "rien"
   },
   {
    "nom": "Les boules du tirage précédent ressortent",
    "sens": "Un mélange insuffisant d'un tirage à l'autre.",
-   "p": 0.674,
+   "p": 0.718,
    "verdict": "rien"
   },
   {
    "nom": "Les boules d'il y a deux tirages ressortent",
    "sens": "Un cycle caché entre les tirages.",
-   "p": 0.811,
+   "p": 0.874,
    "verdict": "rien"
   },
   {
    "nom": "Trop ou pas assez de numéros qui se suivent",
    "sens": "Des boules voisines qui restent groupées.",
-   "p": 0.618,
+   "p": 0.585,
    "verdict": "rien"
   },
   {
    "nom": "La somme des boules est trop haute ou trop basse",
    "sens": "Les petits ou les grands numéros favorisés.",
-   "p": 0.894,
+   "p": 0.824,
    "verdict": "rien"
   },
   {
    "nom": "Certaines étoiles sortent trop ou pas assez",
    "sens": "Une étoile plus lourde ou plus légère.",
-   "p": 0.203,
+   "p": 0.229,
    "verdict": "rien"
   },
   {
    "nom": "Certaines paires d'étoiles sortent trop ensemble",
    "sens": "Des étoiles qui se suivent dans la machine.",
-   "p": 0.05,
-   "verdict": "à surveiller"
+   "p": 0.083,
+   "verdict": "rien"
   },
   {
    "nom": "Les étoiles du tirage précédent ressortent",
    "sens": "Un mélange insuffisant des étoiles.",
-   "p": 0.578,
+   "p": 0.575,
    "verdict": "rien"
   }
  ]
